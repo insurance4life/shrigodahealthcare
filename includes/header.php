@@ -1,8 +1,15 @@
+<?php require_once __DIR__ . '/../company.php'; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/png" href="favicon-32x32.png" sizes="32x32" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Shrigoda Healthcare" />
+  <link rel="manifest" href="site.webmanifest" />
   <title><?php echo isset($page_title) ? htmlspecialchars($page_title) : 'Shrigoda Healthcare'; ?></title>
   <?php if (isset($page_description)): ?>
   <meta name="description" content="<?php echo htmlspecialchars($page_description); ?>" />

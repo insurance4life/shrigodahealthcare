@@ -141,7 +141,7 @@ $page_description = "Explore the full range of health services available under S
     <p>Choose the membership that's right for you and access all live services today.</p>
     <div class="cta-buttons">
       <a href="membership.php" class="btn btn-white btn-lg">View Membership Plans →</a>
-      <a href="https://wa.me/9830024236" target="_blank" class="btn btn-whatsapp btn-lg">💬 Talk to Us</a>
+      <a href="https://wa.me/<?= company_e(COMPANY_WHATSAPP) ?>" target="_blank" class="btn btn-whatsapp btn-lg">💬 Talk to Us</a>
     </div>
   </div>
 </section>
