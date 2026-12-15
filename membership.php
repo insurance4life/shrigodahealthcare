@@ -103,7 +103,7 @@ SCRIPTS;
           <li><span class="feat-check">✓</span> Dedicated Health Manager</li>
         </ul>
         <a href="#enquiry-form" class="btn btn-outline" style="width:100%; justify-content:center; margin-bottom:10px;">Get Platinum</a>
-        <a href="https://wa.me/9830024236" target="_blank" class="btn btn-whatsapp btn-sm" style="width:100%; justify-content:center;">💬 Talk to Us First</a>
+        <a href="https://wa.me/<?= company_e(COMPANY_WHATSAPP) ?>" target="_blank" class="btn btn-whatsapp btn-sm" style="width:100%; justify-content:center;">💬 Talk to Us First</a>
       </div>
     </div>
   </div>
@@ -161,7 +161,7 @@ SCRIPTS;
         <p style="margin-top:16px; margin-bottom:24px;">Fill in your details and a health advisor will reach out within 24 hours to help you choose the right plan for your needs and budget.</p>
         <div style="background:var(--teal-50); border-radius:12px; padding:24px; border:1px solid var(--teal-100);">
           <h4 style="font-size:0.9rem; color:var(--teal-700); margin-bottom:14px;">Prefer WhatsApp?</h4>
-          <a href="https://wa.me/9830024236" target="_blank" class="btn btn-whatsapp" style="width:100%; justify-content:center;">💬 Chat with Us Directly →</a>
+          <a href="https://wa.me/<?= company_e(COMPANY_WHATSAPP) ?>" target="_blank" class="btn btn-whatsapp" style="width:100%; justify-content:center;">💬 Chat with Us Directly →</a>
         </div>
       </div>
       <div class="form-card">

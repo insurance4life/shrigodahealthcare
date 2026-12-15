@@ -1,8 +1,10 @@
 <?php
+require_once __DIR__ . '/company.php';
 $active_page = "partner";
 $page_title = "Partner With Shrigoda Healthcare | Agents, POSPs, NBFCs & Fintechs";
 $page_description = "Become a Shrigoda Healthcare distribution partner. Earn recurring income while offering your clients a high-value daily-use wellness product.";
-$page_scripts = <<<'SCRIPTS'
+$wa_number = company_e(COMPANY_WHATSAPP);
+$page_scripts = <<<SCRIPTS
 <script>
 $('#submitPartner').on('click', function(e) {
     e.preventDefault();
@@ -14,7 +16,7 @@ $('#submitPartner').on('click', function(e) {
           <div style="font-size:3rem; margin-bottom:16px;">🎉</div>
           <h3 style="color:var(--teal-700); margin-bottom:12px;">Application Received!</h3>
           <p style="color:var(--slate-600); margin-bottom:20px;">Our partnerships team will reach out within 48 hours. In the meantime, feel free to WhatsApp us directly.</p>
-          <a href="https://wa.me/9830024236" target="_blank" class="btn btn-whatsapp">💬 WhatsApp Us Now</a>
+          <a href="https://wa.me/{$wa_number}" target="_blank" class="btn btn-whatsapp">💬 WhatsApp Us Now</a>
         </div>
       `);
     }, 1200);
@@ -295,7 +297,7 @@ SCRIPTS;
             <div style="width:40px;height:40px;background:var(--teal-50);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;">💬</div>
             <div>
               <strong style="display:block;font-size:0.875rem;color:var(--slate-800);">WhatsApp us directly</strong>
-              <span style="font-size:0.82rem;color:var(--slate-500);">Want to speak sooner? <a href="https://wa.me/9830024236" style="color:var(--teal-600); font-weight:600;">Chat with us →</a></span>
+              <span style="font-size:0.82rem;color:var(--slate-500);">Want to speak sooner? <a href="https://wa.me/<?= company_e(COMPANY_WHATSAPP) ?>" style="color:var(--teal-600); font-weight:600;">Chat with us →</a></span>
             </div>
           </div>
         </div>
@@ -373,7 +375,7 @@ SCRIPTS;
           Submit Partnership Application
         </button>
         <p style="font-size:0.8rem; color:var(--slate-400); text-align:center; margin-top:14px; margin-bottom:0;">
-          Our partnerships team will reach out within 48 hours. If you'd like to speak to someone sooner, <a href="https://wa.me/9830024236" target="_blank" style="color:var(--teal-600); font-weight:600;display:block;">WhatsApp us directly →</a>
+          Our partnerships team will reach out within 48 hours. If you'd like to speak to someone sooner, <a href="https://wa.me/<?= company_e(COMPANY_WHATSAPP) ?>" target="_blank" style="color:var(--teal-600); font-weight:600;display:block;">WhatsApp us directly →</a>
         </p>
       </div>
     </div>
@@ -387,7 +389,7 @@ SCRIPTS;
     <p>Join our partner network and start distributing India's most daily-use health membership.</p>
     <div class="cta-buttons">
       <a href="#register" class="btn btn-white btn-lg">Register as a Partner →</a>
-      <a href="https://wa.me/9830024236" target="_blank" class="btn btn-whatsapp btn-lg">💬 Talk to Us First</a>
+      <a href="https://wa.me/<?= company_e(COMPANY_WHATSAPP) ?>" target="_blank" class="btn btn-whatsapp btn-lg">💬 Talk to Us First</a>
     </div>
   </div>
 </section>

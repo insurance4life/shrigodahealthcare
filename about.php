@@ -138,7 +138,7 @@ $page_description = "Learn how Shrigoda Healthcare was built to shift India from
         <p>IRDAI-licensed direct insurance broker</p>
       </div>
       <div class="entity-card">
-        <h4>Shrigoda Healthcare &amp; Services Pvt Ltd</h4>
+        <h4><?= company_e(COMPANY_LEGAL_NAME) ?></h4>
         <p>Health and wellness memberships for individuals, families, and partner channels</p>
       </div>
       <div class="entity-card">

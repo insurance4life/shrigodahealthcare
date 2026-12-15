@@ -1,8 +1,10 @@
 <?php
+require_once __DIR__ . '/company.php';
 $active_page = "contact";
-$page_title = "Contact Shrigoda Healthcare | Mumbai | support@shrigodahealthcare.com";
+$page_title = "Contact Shrigoda Healthcare | " . COMPANY_EMAIL;
 $page_description = "Get in touch with Shrigoda Healthcare for membership queries, partner enquiries, or member support. We respond within 4 business hours.";
-$page_scripts = <<<'SCRIPTS'
+$wa_number = company_e(COMPANY_WHATSAPP);
+$page_scripts = <<<SCRIPTS
 <script>
 $('#submitContact').on('click', function(e) {
     e.preventDefault();
@@ -14,7 +16,7 @@ $('#submitContact').on('click', function(e) {
           <div style="font-size:3rem; margin-bottom:16px;">✅</div>
           <h3 style="color:var(--teal-700); margin-bottom:12px;">Message Sent!</h3>
           <p style="color:var(--slate-600); margin-bottom:20px;">We've received your message and will respond within 4 business hours. Need a faster response?</p>
-          <a href="https://wa.me/9830024236" target="_blank" class="btn btn-whatsapp">💬 WhatsApp Us Now</a>
+          <a href="https://wa.me/{$wa_number}" target="_blank" class="btn btn-whatsapp">💬 WhatsApp Us Now</a>
         </div>
       `);
     }, 1200);
@@ -38,7 +40,7 @@ SCRIPTS;
 <div style="background:linear-gradient(135deg, #25D366, #128C7E); padding:16px 0; text-align:center;">
   <div class="container" style="display:flex; align-items:center; justify-content:center; gap:16px; flex-wrap:wrap;">
     <span style="color:white; font-size:0.95rem; font-weight:600;">💬 Fastest response: WhatsApp us directly</span>
-    <a href="https://wa.me/9830024236" target="_blank" class="btn btn-white btn-sm" style="color:#128C7E;">Open WhatsApp Chat →</a>
+    <a href="https://wa.me/<?= company_e(COMPANY_WHATSAPP) ?>" target="_blank" class="btn btn-white btn-sm" style="color:#128C7E;">Open WhatsApp Chat →</a>
   </div>
 </div>
 
@@ -55,7 +57,15 @@ SCRIPTS;
           <div class="contact-info-icon">✉️</div>
           <div class="contact-info-text">
             <strong>Email Us</strong>
-            <a href="mailto:support@shrigodahealthcare.com">support@shrigodahealthcare.com</a>
+            <a href="mailto:<?= company_e(COMPANY_EMAIL) ?>"><?= company_e(COMPANY_EMAIL) ?></a>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📞</div>
+          <div class="contact-info-text">
+            <strong>Call Us</strong>
+            <a href="tel:<?= company_e(preg_replace('/\s+/', '', COMPANY_PHONE)) ?>"><?= company_e(COMPANY_PHONE) ?></a>
           </div>
         </div>
 
@@ -63,7 +73,7 @@ SCRIPTS;
           <div class="contact-info-icon">💬</div>
           <div class="contact-info-text">
             <strong>WhatsApp</strong>
-            <a href="https://wa.me/9830024236" target="_blank" style="color:var(--teal-600); font-weight:600;">Chat with us on WhatsApp →</a>
+            <a href="https://wa.me/<?= company_e(COMPANY_WHATSAPP) ?>" target="_blank" style="color:var(--teal-600); font-weight:600;">Chat with us on WhatsApp →</a>
             <span style="display:block; margin-top:4px; font-size:0.8rem; color:var(--slate-400);">Fastest path for most queries in India</span>
           </div>
         </div>
@@ -71,8 +81,16 @@ SCRIPTS;
         <div class="contact-info-item">
           <div class="contact-info-icon">📍</div>
           <div class="contact-info-text">
-            <strong>Office Address</strong>
-            <span>203, Shivam Square, 4, Sahar Road,<br>Andheri (E), Mumbai 400069,<br>Maharashtra, India</span>
+            <strong>Registered Office</strong>
+            <span><?= company_e(COMPANY_REGISTERED_OFFICE) ?></span>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon">🏢</div>
+          <div class="contact-info-text">
+            <strong>Corporate Office</strong>
+            <span><?= company_e(COMPANY_CORPORATE_OFFICE) ?></span>
           </div>
         </div>
 
@@ -157,7 +175,7 @@ SCRIPTS;
 
         <div style="margin-top:16px; padding:14px 16px; background:var(--slate-50); border-radius:8px; border:1px solid var(--slate-200); text-align:center;">
           <p style="font-size:0.8rem; color:var(--slate-500); margin:0;">Or reach us directly on WhatsApp for an instant response.<br>
-          <a href="https://wa.me/9830024236" target="_blank" style="color:#25D366; font-weight:600;">💬 Open WhatsApp →</a></p>
+          <a href="https://wa.me/<?= company_e(COMPANY_WHATSAPP) ?>" target="_blank" style="color:#25D366; font-weight:600;">💬 Open WhatsApp →</a></p>
         </div>
       </div>
     </div>

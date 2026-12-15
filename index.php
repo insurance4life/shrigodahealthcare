@@ -59,7 +59,7 @@ SCRIPTS;
         <p class="hero-body">Most people only think about health when something goes wrong. We built Shrigoda Healthcare for the other 364 days — the daily choices, the early check-ins, the conversations that prevent crises.</p>
         <div class="hero-ctas">
           <a href="membership.php" class="btn btn-primary btn-lg">Explore Membership Plans</a>
-          <a href="https://wa.me/9830024236" target="_blank" class="btn btn-whatsapp btn-lg">
+          <a href="https://wa.me/<?= company_e(COMPANY_WHATSAPP) ?>" target="_blank" class="btn btn-whatsapp btn-lg">
             <span>💬</span> Talk to Us on WhatsApp
           </a>
         </div>
@@ -314,12 +314,12 @@ SCRIPTS;
           <li><span class="feat-check">✓</span> Dedicated Health Manager</li>
         </ul>
         <a href="membership.php" class="btn btn-outline" style="width:100%; justify-content:center; margin-bottom:10px;">Get Platinum</a>
-        <a href="https://wa.me/9830024236" target="_blank" class="btn btn-whatsapp btn-sm" style="width:100%; justify-content:center;">💬 Talk to Us First</a>
+        <a href="https://wa.me/<?= company_e(COMPANY_WHATSAPP) ?>" target="_blank" class="btn btn-whatsapp btn-sm" style="width:100%; justify-content:center;">💬 Talk to Us First</a>
       </div>
     </div>
     <div style="text-align:center; margin-top:32px; padding:24px; background:var(--teal-50); border-radius:12px; border:1px solid var(--teal-100);">
       <p style="font-size:1rem; font-weight:600; color:var(--slate-800); margin-bottom:12px;">Not sure which plan is right for you?</p>
-      <a href="https://wa.me/9830024236" target="_blank" class="btn btn-whatsapp">💬 Talk to a Health Advisor →</a>
+      <a href="https://wa.me/<?= company_e(COMPANY_WHATSAPP) ?>" target="_blank" class="btn btn-whatsapp">💬 Talk to a Health Advisor →</a>
     </div>
   </div>
 </section>
