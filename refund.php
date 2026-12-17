@@ -31,7 +31,9 @@ $page_description = 'How to cancel consultations, lab tests, medicine and wellne
       <h2>1. How refunds work</h2>
       <ul>
         <li>Refunds go back to the payment method you paid with.</li>
-        <li>Once a refund is approved, it reaches your account within 7 working days. Your bank may take a little longer to show it.</li>
+        <li>Every refund request is first checked by our finance team. Once it is approved, the refund takes 3 to 7 working days to reach you. Your bank may take a little longer to show it.</li>
+        <li>When you cancel, we confirm that your refund request has been received, and update you once our team has checked it.</li>
+        <li>Packages and plans that you got free (for example, with a free coupon or at no cost) and packages or plans that last one day cannot be cancelled, as nothing was paid for them or they are used straight away.</li>
         <li>If a payment fails but money leaves your account, or you are charged twice, the extra amount is refunded in full.</li>
         <li>We tell you the refund amount before you cancel, and confirm by message when the refund is initiated.</li>
         <li>We do not charge a cancellation fee unless one was shown to you before you paid.</li>
@@ -70,21 +72,23 @@ $page_description = 'How to cancel consultations, lab tests, medicine and wellne
 
       <h2>6. AI health scan packages</h2>
       <ul>
-        <li>If you have not used any scan in a package, you can cancel within 7 days of buying it for a full refund.</li>
-        <li>Once a scan in the package has been used, the package is not refunded.</li>
+        <li>You can cancel a package from My Orders within 3 days of buying it, while it is still valid and before any scan has been started on it. You get a full refund of what you paid.</li>
+        <li>Once a scan has been started (a scan link has been created), the package cannot be cancelled or refunded.</li>
+        <li>A cancelled package stops straight away and cannot be used.</li>
         <li>If a scan cannot be completed because of a problem on our or our partner's side, it is not counted and you can take it again.</li>
       </ul>
 
       <h2>7. Dental plans and appointments</h2>
       <ul>
-        <li>Dental plans: if no benefit has been used, you can cancel within 7 days of buying for a full refund. After that, a plan is not refunded.</li>
+        <li>Dental plans: you can cancel from My Orders within 3 days of buying, if no benefit has been used and no clinic visit is booked. You get a full refund of what you paid. If a visit is booked, cancel the visit first. After 3 days, a plan is not refunded.</li>
+        <li>A cancelled plan stops straight away, and its wallet can no longer be used.</li>
         <li>Dental clinic appointments can be cancelled before the appointment time for a full refund.</li>
       </ul>
 
       <h2>8. Memberships</h2>
       <ul>
-        <li><strong>7-day cooling-off:</strong> if you have not used any membership benefit, you can cancel within 7 days of enrolment for a full refund.</li>
-        <li>After the cooling-off period, or once a benefit has been used, a membership is not refunded.</li>
+        <li>Memberships are delivered by our partners. To cancel, send us a request with your membership details. A cancellation and any refund depend on the partner's approval, and on the membership not having been activated or used with the partner.</li>
+        <li>Once the partner approves, our finance team checks the refund and you are told the amount before it is sent.</li>
         <li>Memberships do not renew automatically, so nothing needs to be cancelled to let one end. We remind you before it ends.</li>
         <li>You can move to a different plan when you renew.</li>
         <li>If your membership came through an employer or partner, the same terms apply, unless your employer's agreement with us says otherwise. Contact us directly rather than through the partner.</li>

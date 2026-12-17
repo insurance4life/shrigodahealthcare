@@ -509,6 +509,8 @@ p {line-height: 1.75; }
 
 .service-card h3 { font-size: 1.05rem; margin-bottom: 8px; }
 .service-card p { font-size: 0.875rem; line-height: 1.65; }
+.service-card .service-link { display: inline-block; margin-top: 10px; font-size: 0.875rem; font-weight: 600; color: var(--teal-700); text-decoration: underline; text-underline-offset: 3px; }
+.service-card .service-link:hover { color: var(--teal-500); }
 
 /* ============ HOW IT WORKS ============ */
 .steps-grid {
@@ -1206,6 +1208,8 @@ color: white;; }
 }
 
 .legal-content h2 { font-size: 1.4rem; margin: 36px 0 12px; color: var(--slate-900); }
+/* A section opened from a link (disclaimer.php#dental) clears the sticky menu. */
+.legal-content [id] { scroll-margin-top: 96px; }
 .legal-content h3 { font-size: 1.1rem; margin: 24px 0 10px; }
 .legal-content p { margin-bottom: 14px; font-size: 0.9rem; }
 .legal-content ul { margin: 10px 0 16px 20px; }
