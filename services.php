@@ -51,7 +51,8 @@ $page_description = "Explore the full range of health services available under S
           </div>
           <div style="background: #6bd8ae;border-radius:12px;padding:20px;color:white;">
             <h4 style="font-size:0.85rem; color:#ffffff; text-transform:uppercase; letter-spacing:0.08em; font-weight:700; margin-bottom:12px;">How to Access</h4>
-            <p style="font-size:0.85rem; color:rgba(255,255,255); line-height:1.65;margin-bottom:0;">Log in to the Shrigoda Healthcare app or web portal → Select 'Consult a Doctor' → Choose specialisation → Connect instantly or schedule for a time that suits you.</p>
+            <p style="font-size:0.85rem; color:rgba(255,255,255); line-height:1.65;margin-bottom:12px;">Log in to the BeyondSure app or website → Select 'Consult a Doctor' → Choose specialisation → Connect instantly or schedule for a time that suits you.</p>
+            <a href="https://healthcare.beyondsure.in/doctors" target="_blank" rel="noopener" style="display:inline-block; background:white; color:var(--teal-700); font-weight:700; font-size:0.85rem; padding:8px 16px; border-radius:8px;">Consult a Doctor →</a>
           </div>
         </div>
       </div>
@@ -79,7 +80,7 @@ $page_description = "Explore the full range of health services available under S
               <li style="display:flex; gap:10px; padding:8px 0; border-bottom:1px solid var(--slate-100); font-size:0.875rem; color:var(--slate-700);"><span style="color:#16A34A; font-weight:800;">✓</span> Access to partner fitness network in your city</li>
               <li style="display:flex; gap:10px; padding:8px 0; border-bottom:1px solid var(--slate-100); font-size:0.875rem; color:var(--slate-700);"><span style="color:#16A34A; font-weight:800;">✓</span> Gyms, yoga studios, swimming pools, and wellness centres</li>
               <li style="display:flex; gap:10px; padding:8px 0; border-bottom:1px solid var(--slate-100); font-size:0.875rem; color:var(--slate-700);"><span style="color:#16A34A; font-weight:800;">✓</span> Check-ins tracked via app</li>
-              <li style="display:flex; gap:10px; padding:8px 0; font-size:0.875rem; color:var(--slate-700);"><span style="color:#16A34A; font-weight:800;">✓</span> Network expanding across cities through 2025</li>
+              <li style="display:flex; gap:10px; padding:8px 0; font-size:0.875rem; color:var(--slate-700);"><span style="color:#16A34A; font-weight:800;">✓</span> Network expanding to more cities</li>
             </ul>
           </div>
           <div style="background: #6bd8ae;border-radius:12px;padding:20px;color:white;">
@@ -92,44 +93,67 @@ $page_description = "Explore the full range of health services available under S
   </div>
 </section>
 
-<!-- COMING SOON -->
+<!-- MORE LIVE SERVICES -->
 <section class="section section-alt">
   <div class="container">
     <div class="section-header text-center" style="margin-bottom:40px;">
+      <span class="eyebrow">Also Live</span>
+      <h2>More Ways to Look After Your Health</h2>
+      <p class="section-subtext" style="margin-top:12px;">Book these on BeyondSure today, on the website or in the app.</p>
+    </div>
+    <div class="service-grid">
+      <div class="service-card">
+        <span class="service-badge badge-live">✦ Live Now</span>
+        <div class="service-icon">🔬</div>
+        <h3>Diagnostic Lab Tests</h3>
+        <p>Book from 500+ diagnostic tests with home sample collection from NABL-certified labs, in the BeyondSure app. Annual health packages, condition-specific panels and one-off tests, with digital reports.</p>
+        <a href="https://play.google.com/store/apps/details?id=com.beyondsure" target="_blank" rel="noopener" class="service-link">Download our app →</a>
+      </div>
+      <div class="service-card">
+        <span class="service-badge badge-live">✦ Live Now</span>
+        <div class="service-icon">💊</div>
+        <h3>Medicine Delivery</h3>
+        <p>Order prescribed medicines from licensed partner pharmacies, with clear prices, and get them delivered to your door.</p>
+        <a href="https://healthcare.beyondsure.in/medicines" target="_blank" rel="noopener" class="service-link">Order Medicines →</a>
+      </div>
+      <div class="service-card">
+        <span class="service-badge badge-live">✦ Live Now</span>
+        <div class="service-icon">🧠</div>
+        <h3>Mind Gym</h3>
+        <p>Guided exercises for stress, sleep and focus — short activities you can do any time, because complete health includes your mental wellbeing.</p>
+        <a href="https://healthcare.beyondsure.in/patient/mind-gym" target="_blank" rel="noopener" class="service-link">Open Mind Gym →</a>
+      </div>
+      <div class="service-card">
+        <span class="service-badge badge-live">✦ Live Now</span>
+        <div class="service-icon">🦷</div>
+        <h3>Dental Care, Cashless</h3>
+        <p>Dental check-ups, cleanings and treatment, cashless at partner clinics with a Dental360 plan. Book clinic visits online and pay from your plan's wallet.</p>
+        <a href="https://healthcare.beyondsure.in/dental" target="_blank" rel="noopener" class="service-link">Explore Dental360 →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMING SOON -->
+<section class="section">
+  <div class="container">
+    <div class="section-header text-center" style="margin-bottom:40px;">
       <span class="eyebrow">In the Pipeline</span>
-      <h2>Rolling Out Through 2025</h2>
-      <p class="section-subtext" style="margin-top:12px;">These services are in active development. Leave your email to be notified as each launches.</p>
+      <h2>Coming Soon</h2>
+      <p class="section-subtext" style="margin-top:12px;">These services are in development. We will let members know as each one launches.</p>
     </div>
     <div class="service-grid">
       <div class="service-card coming-soon">
         <span class="service-badge badge-soon">Coming Soon</span>
         <div class="service-icon" style="background:var(--coming-soon-bg);">🏥</div>
         <h3>Cashless OPD Network</h3>
-        <p>Walk into partnered hospitals and clinics without upfront payment. OPD consultations, minor procedures, and follow-ups — covered. Growing network of hospitals, nursing homes, and specialty clinics across India.</p>
+        <p>Walk into partnered hospitals and clinics without upfront payment. OPD consultations, minor procedures and follow-ups, at a growing network of hospitals, nursing homes and specialty clinics.</p>
       </div>
       <div class="service-card coming-soon">
         <span class="service-badge badge-soon">Coming Soon</span>
-        <div class="service-icon" style="background:var(--coming-soon-bg);">🔬</div>
-        <h3>Diagnostic Lab Tests</h3>
-        <p>Book from 500+ diagnostic tests with home sample collection. Reports delivered digitally within hours, from NABL-certified labs. Annual health packages, condition-specific panels, and one-off tests.</p>
-      </div>
-      <div class="service-card coming-soon">
-        <span class="service-badge badge-soon">Coming Soon</span>
-        <div class="service-icon" style="background:var(--coming-soon-bg);">💊</div>
-        <h3>Medicine Delivery</h3>
-        <p>Order prescribed medicines through the app. Verified pharmacy network, transparent pricing, and pan-India delivery. Prescription uploaded from your teleconsultation auto-populates your medicine order.</p>
-      </div>
-      <div class="service-card coming-soon">
-        <span class="service-badge badge-soon">Coming Soon</span>
-        <div class="service-icon" style="background:var(--coming-soon-bg);">🧠</div>
-        <h3>Mental Wellness</h3>
-        <p>Counselling sessions with certified therapists and psychologists. Individual, couple, and family sessions available. Stress management, anxiety, relationship issues, work burnout — we don't discriminate by reason.</p>
-      </div>
-      <div class="service-card coming-soon">
-        <span class="service-badge badge-soon">Coming Soon</span>
-        <div class="service-icon" style="background:var(--coming-soon-bg);">🦷</div>
-        <h3>Dental &amp; Vision Care</h3>
-        <p>Annual check-ups, cleanings, and basic dental procedures — covered. Vision tests and eyeglass/lens benefit included. The things every plan used to ignore, now part of yours.</p>
+        <div class="service-icon" style="background:var(--coming-soon-bg);">👓</div>
+        <h3>Vision Care</h3>
+        <p>Eye tests and eyeglass and lens benefits — the things every plan used to ignore, soon part of yours.</p>
       </div>
     </div>
   </div>

@@ -45,7 +45,7 @@ SCRIPTS;
 
 <!-- INFO BAND -->
 <div class="info-band">
-  🌿 Now Live: 24/7 Teleconsultation + Fitness Network Access &nbsp;·&nbsp; OPD, Labs & more rolling out through 2025
+  🌿 Now Live: 24/7 Teleconsultation + Fitness Network Access &nbsp;·&nbsp; OPD, Labs & more
 </div>
 
 <!-- HERO -->
@@ -151,18 +151,19 @@ SCRIPTS;
     </div>
     <div class="service-grid">
       <!-- LIVE -->
-      <div class="service-card coming-soon">
+      <div class="service-card">
         <span class="service-badge badge-live">✦ Live Now</span>
-        <div class="service-icon" style="background:var(--coming-soon-bg);">✈️</div>
+        <div class="service-icon">✈️</div>
         <h3>Travel Worry-Free, Anywhere</h3>
         <p>Comprehensive travel insurance covering medical emergencies, trip cancellations, lost baggage, and more — so every journey is protected from the moment you leave home.</p>
-        <a href="https://travel.shrigodahealthcare.com/login" rel="noopener noreferrer" class="service-link text-success text-decoration-underline">Explore Travel Insurance →</a>
+        <a href="https://travel.shrigodahealthcare.com/login" target="_blank" rel="noopener noreferrer" class="service-link">Explore Travel Insurance →</a>
       </div>
       <div class="service-card">
         <span class="service-badge badge-live">✦ Live Now</span>
         <div class="service-icon">📱</div>
         <h3>Talk to a Doctor in Minutes</h3>
         <p>Get prescriptions, second opinions, and specialist advice from certified doctors — anytime, anywhere. Available 24 hours, 7 days a week.</p>
+        <a href="https://healthcare.beyondsure.in/doctors" target="_blank" rel="noopener" class="service-link">Consult a Doctor →</a>
       </div>
       <div class="service-card">
         <span class="service-badge badge-live">✦ Live Now</span>
@@ -176,36 +177,40 @@ SCRIPTS;
         <h3>Your Entire Health Life, Planned</h3>
         <p>One annual plan that bundles consultations, fitness, and preventive benefits — so you stop paying piecemeal and start living proactively.</p>
       </div>
+      <div class="service-card">
+        <span class="service-badge badge-live">✦ Live Now</span>
+        <div class="service-icon">🔬</div>
+        <h3>Lab Tests, At Your Doorstep</h3>
+        <p>Book from 500+ diagnostic tests with home sample collection from NABL-certified labs, in the BeyondSure app. Digital reports in hours.</p>
+        <a href="https://play.google.com/store/apps/details?id=com.beyondsure" target="_blank" rel="noopener" class="service-link">Download our app →</a>
+      </div>
+      <div class="service-card">
+        <span class="service-badge badge-live">✦ Live Now</span>
+        <div class="service-icon">💊</div>
+        <h3>Medicines Delivered to Your Door</h3>
+        <p>Order prescribed medicines with verified pharmacies and get them delivered across India. Never run out again.</p>
+        <a href="https://healthcare.beyondsure.in/medicines" target="_blank" rel="noopener" class="service-link">Order Medicines →</a>
+      </div>
+      <div class="service-card">
+        <span class="service-badge badge-live">✦ Live Now</span>
+        <div class="service-icon">🧠</div>
+        <h3>Mind Matters Too</h3>
+        <p>Guided exercises for stress, sleep and focus in Mind Gym — because complete health includes your mental wellbeing.</p>
+        <a href="https://healthcare.beyondsure.in/patient/mind-gym" target="_blank" rel="noopener" class="service-link">Open Mind Gym →</a>
+      </div>
+      <div class="service-card">
+        <span class="service-badge badge-live">✦ Live Now</span>
+        <div class="service-icon">🦷</div>
+        <h3>Dental Care, Cashless</h3>
+        <p>Dental check-ups, cleanings and treatment, cashless at partner clinics with a Dental360 plan. Vision tests are coming soon.</p>
+        <a href="https://healthcare.beyondsure.in/dental" target="_blank" rel="noopener" class="service-link">Explore Dental360 →</a>
+      </div>
       <!-- COMING SOON -->
       <div class="service-card coming-soon">
         <span class="service-badge badge-soon">Coming Soon</span>
         <div class="service-icon" style="background:var(--coming-soon-bg);">🏥</div>
         <h3>Cashless OPD at Top Hospitals</h3>
         <p>Walk into partnered hospitals and clinics near you without upfront payments. OPD network expansion in progress.</p>
-      </div>
-      <div class="service-card coming-soon">
-        <span class="service-badge badge-soon">Coming Soon</span>
-        <div class="service-icon" style="background:var(--coming-soon-bg);">🔬</div>
-        <h3>Lab Tests, At Your Doorstep</h3>
-        <p>Book from 500+ diagnostic tests with home sample collection from NABL-certified labs. Digital reports in hours.</p>
-      </div>
-      <div class="service-card coming-soon">
-        <span class="service-badge badge-soon">Coming Soon</span>
-        <div class="service-icon" style="background:var(--coming-soon-bg);">💊</div>
-        <h3>Medicines Delivered to Your Door</h3>
-        <p>Order prescribed medicines with verified pharmacies and get them delivered across India. Never run out again.</p>
-      </div>
-      <div class="service-card coming-soon">
-        <span class="service-badge badge-soon">Coming Soon</span>
-        <div class="service-icon" style="background:var(--coming-soon-bg);">🧠</div>
-        <h3>Mind Matters Too</h3>
-        <p>Counselling, therapy sessions, and emotional wellness support — because complete health includes your mental wellbeing.</p>
-      </div>
-      <div class="service-card coming-soon">
-        <span class="service-badge badge-soon">Coming Soon</span>
-        <div class="service-icon" style="background:var(--coming-soon-bg);">🦷</div>
-        <h3>Head-to-Toe Coverage</h3>
-        <p>Dental check-ups, cleanings, and vision tests — the often-ignored essentials, now part of your annual membership.</p>
       </div>
     </div>
     <div style="text-align:center; margin-top:36px;">
@@ -498,7 +503,7 @@ SCRIPTS;
       </div>
       <div class="faq-item">
         <button class="faq-question">What services can I use right now? <span class="faq-icon">+</span></button>
-        <div class="faq-answer">From Day 1, your membership gives you unlimited teleconsultations with certified doctors and access to our fitness partner network. Diagnostic labs, OPD, medicine delivery, mental wellness, and dental/vision benefits are rolling out through 2025.</div>
+        <div class="faq-answer">From Day 1, your membership gives you unlimited teleconsultations with certified doctors and access to our fitness partner network. Diagnostic labs, OPD, medicine delivery, mental wellness, and dental/vision benefits and more.</div>
       </div>
       <div class="faq-item">
         <button class="faq-question">Can I cover my family under one membership? <span class="faq-icon">+</span></button>

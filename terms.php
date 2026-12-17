@@ -101,7 +101,7 @@ $page_description = 'The terms for using BeyondSure and BeyondSure+ by Shrigoda 
 
       <h2>11. Memberships</h2>
       <ul>
-        <li>A membership gives access to the benefits of its plan, as shown on the plan page when you buy it, for 12 months from enrolment.</li>
+        <li>A membership gives access to the benefits of its plan, as shown on the plan page when you buy it, for the period of that plan (for example, 3 or 12 months) from enrolment.</li>
         <li>Memberships do not renew automatically. We remind you before yours ends.</li>
         <li>Benefits are for the named member and the family members covered by the plan, and cannot be transferred or resold.</li>
         <li>A membership is not insurance. It gives access to services, not cover or claims.</li>
